@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SpilitGamer</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+    /* Particle canvas full screen */
+    #particle-canvas {
+      position: fixed;
+      top:0;
+      left:0;
+      width:100%;
+      height:100%;
+      pointer-events:none;
+      z-index:0;
+    }
+    .btn.insta {
+    background: #E4405F; /* Instagram pink gradient color */
+}
+
+.btn.insta:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 15px #E4405F;
+}
+
+    /* Content above particles */
+    .content {
+      position: relative;
+      z-index: 1;
+      padding: 50px 20px;
+    }
+
+/* 🔥 Animated Background */
+
+body {
+
+    background: linear-gradient(-45deg, #0f0f0f, #001f1f, #000000, #002626);
+    background-size: 400% 400%;
+    animation: bgAnimation 10s infinite alternate;
+    color: white;
+    text-align: center;
+}
+
+@keyframes bgAnimation {
+    0% {background-position: left;}
+    100% {background-position: right;}
+}
+
+/* Header */
+header {
+    padding: 20px;
+    font-size: 26px;
+    letter-spacing: 2px;
+    border-bottom: 2px solid #00ffcc;
+    animation: fadeDown 1s ease;
+}
+
+/* Animation */
+@keyframes fadeDown {
+    from {opacity: 0; transform: translateY(-30px);}
+    to {opacity: 1; transform: translateY(0);}
+}
+
+.main {
+    padding: 50px 20px;
+}
+
+/* Logo */
+.logo {
+    width: 150px;
+    border-radius: 50%;
+    border: 3px solid #00ffcc;
+    margin-bottom: 20px;
+    animation: glow 2s infinite alternate;
+}
+
+@keyframes glow {
+    from {box-shadow: 0 0 10px #00ffcc;}
+    to {box-shadow: 0 0 25px #00ffcc;}
+}
+
+/* Text */
+h2 {
+    margin-bottom: 10px;
+    font-size: 30px;
+    animation: fadeIn 2s ease;
+}
+
+p {
+    color: #ccc;
+    margin-bottom: 30px;
+}
+
+/* Buttons */
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    padding: 12px 25px;
+    border-radius: 25px;
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.yt {
+    background: red;
+}
+
+.yt:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 15px red;
+}
+
+.dc {
+    background: #5865F2;
+}
+
+.dc:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 15px #5865F2;
+}
+
+/* Featured Video */
+iframe {
+    margin-top: 30px;
+    border-radius: 15px;
+    box-shadow: 0 0 20px #00ffcc;
+    animation: fadeIn 2s ease;
+}
+
+/* Fade Animation */
+@keyframes fadeIn {
+    from {opacity: 0;}
+    to {opacity: 1;}
+}
+
+/* Footer */
+footer {
+    margin-top: 50px;
+    padding: 15px;
+    border-top: 2px solid #00ffcc;
+}
+</style>
+
+</head>
+<body>
+
+<header>
+    SpilitGamer 🎮
+</header>
+
+<section class="main">
+
+    <img src="Web.png" class="logo">
+
+    <h2>Welcome to SpilitGamer 🔥</h2>
+    <p>Minecraft Animations & Gaming Content</p>
+
+    <div class="buttons">
+        <a href="https://www.youtube.com/@Spilitgamer" target="_blank" class="btn yt">YouTube</a>
+       <a href="https://discord.gg/r3eXaYkC6W" target="_blank" class="btn dc">Discord</a>
+       <a href="https://www.instagram.com/spilitgamers?igsh=amh0bjFjaGVoaTNy" target="_blank" class="btn insta">Instagram</a>
+       
+
+        
+    </div>
+
+    <!-- 🔥 Featured Short -->
+    <h2 style="text-align:center; margin-top:30px;">🔥 Featured Shorts</h2>
+
+<div class="shorts-grid">
+  <iframe width="350" height="200" 
+    src="https://www.youtube.com/embed/NfL7fvnnTQQ" 
+    title="Short 1" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen>
+  </iframe>
+
+  <iframe width="350" height="200" 
+    src="https://www.youtube.com/embed/wW8wT8ZaQyw" 
+    title="Short 2" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen>
+  </iframe>
+
+  <iframe width="350" height="200" 
+    src="https://www.youtube.com/embed/MXqATwDD4XA" 
+    title="Short 3" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen>
+  </iframe>
+
+  <iframe width="350" height="200" 
+    src="https://www.youtube.com/embed/uiQYe51zwkQ" 
+    title="Short 4" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen>
+  </iframe>
+</div>
+
+<style>
+.shorts-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* 1 row me 2 shorts */
+  gap: 10px; /* spacing */
+  justify-items: center;
+  margin: 20px auto;
+  max-width: 750px; /* grid max width */
+}
+
+.shorts-grid iframe {
+  width: 80%;
+  height: 200px;
+  border-radius: 8px;
+}
+</style>
+    
+
+<footer>
+    © 2026 SpilitGamer | All Rights Reserved
+    <p><a href="privacy.html" style="color:#00ffcc;">Privacy Policy</a></p>
+</footer>
+
+</body>
+</html>
